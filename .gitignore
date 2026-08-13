@@ -1,0 +1,15 @@
+target/
+dist/
+database/*.accdb
+database/*.laccdb
+logs/
+backups/
+receipts/
+exports/
+.idea/
+*.iml
+.vscode/
+*.log
+*.class
+scripts/MakeIco.exe
+.DS_Store
